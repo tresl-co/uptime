@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 130,
-    "timeDay": 99,
-    "timeWeek": 129,
-    "timeMonth": 125,
-    "timeYear": 131,
+    "time": 131,
+    "timeDay": 193,
+    "timeWeek": 159,
+    "timeMonth": 131,
+    "timeYear": 132,
     "dailyMinutesDown": {}
   },
   {
@@ -28,14 +28,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 237,
-    "timeDay": 122,
-    "timeWeek": 154,
-    "timeMonth": 646,
+    "time": 236,
+    "timeDay": 108,
+    "timeWeek": 158,
+    "timeMonth": 645,
     "timeYear": 199,
-    "dailyMinutesDown": {
-      "2025-12-05": 21
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "api.tresl.co",
@@ -49,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 253,
-    "timeDay": 154,
-    "timeWeek": 223,
-    "timeMonth": 300,
+    "timeDay": 188,
+    "timeWeek": 213,
+    "timeMonth": 299,
     "timeYear": 271,
     "dailyMinutesDown": {
       "2026-01-15": 16,
